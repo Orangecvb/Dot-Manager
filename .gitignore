@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+
+# 本地任务材料及扩展打包产物
+/ai-temp/
+/Dot-Manager-*.zip
+*.crx
+*.pem
